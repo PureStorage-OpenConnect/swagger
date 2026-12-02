@@ -6842,6 +6842,7 @@ paths:
       description: |
         Displays a list of software bundles.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Filter'
       - $ref: '#/components/parameters/Ids'
@@ -6863,6 +6864,7 @@ paths:
       description: |
         Creates and initiates a software bundle download.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       requestBody:
         content:
@@ -7311,8 +7313,9 @@ paths:
     get:
       tags:
       - Support
-      summary: List connection paths
-      description: Displays connection paths between the current array and each connected array.
+      summary: List support settings
+      description: |
+        Displays the array's phonehome and proxy settings and the status of remote assist.
       parameters:
       - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
@@ -7332,8 +7335,9 @@ paths:
     patch:
       tags:
       - Support
-      summary: Create connection path
-      description: Creates a connection path from the array to another array.
+      summary: Update support settings
+      description: |
+        Updates the array's phonehome or proxy settings, or starts or stops a remote assist session.
       parameters:
       - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'

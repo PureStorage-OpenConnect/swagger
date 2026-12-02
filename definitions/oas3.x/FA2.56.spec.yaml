@@ -1650,6 +1650,7 @@ paths:
       summary: DIMM Cache status
       description: The status of the DIMM cache.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/History_end_time'
       - $ref: '#/components/parameters/History_resolution'
       - $ref: '#/components/parameters/History_start_time'
@@ -2499,6 +2500,7 @@ paths:
       summary: GET buckets
       description: List object store bucket attributes such as creation time and space usage.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -2539,6 +2541,7 @@ paths:
       summary: POST buckets
       description: Create a new object store bucket.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Names_required'
@@ -2568,6 +2571,7 @@ paths:
       summary: DELETE buckets
       description: Delete object store buckets.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Ids'
@@ -2587,6 +2591,7 @@ paths:
       summary: PATCH buckets
       description: Modify object store bucket attributes such as destroyed and versioning.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Ids'
@@ -3607,6 +3612,7 @@ paths:
         progress will result in an error. When NLM reclamation is initiated, all NLM locks are deleted
         and client applications are notified that they can reacquire their locks within a grace period.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       responses:
@@ -7743,6 +7749,7 @@ paths:
         list all the rules for the bucket, else it returns an error.
 
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Bucket_ids'
@@ -7788,6 +7795,7 @@ paths:
         it will be automatically generated in the format "faRuleIdX".
 
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Confirm_date'
       - $ref: '#/components/parameters/Context_names'
@@ -7822,6 +7830,7 @@ paths:
         delete all the rules for the bucket.
 
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Bucket_ids'
       - $ref: '#/components/parameters/Bucket_names'
@@ -7846,6 +7855,7 @@ paths:
         If `ids` is specified, `bucket_names` or `bucket_ids` is also required.
 
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Bucket_ids'
       - $ref: '#/components/parameters/Bucket_names'
@@ -8453,6 +8463,7 @@ paths:
       summary: GET object-store-access-keys
       description: List object store access keys.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -8492,6 +8503,7 @@ paths:
         The generation of object store access keys. This process produces a new `access key ID` and
         `secret key` for the specified user.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       requestBody:
@@ -8521,6 +8533,7 @@ paths:
       description: Delete an object store access key. Once an access key has been deleted, it cannot be
         recovered.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Names_required'
@@ -8539,6 +8552,7 @@ paths:
       summary: PATCH object-store-access-keys
       description: Enable or disable object store access keys.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Names_required'
@@ -8569,6 +8583,7 @@ paths:
       summary: GET object-store-accounts
       description: The list of object store accounts and their associated attributes.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -8608,6 +8623,7 @@ paths:
       summary: POST object-store-accounts
       description: The creation of an object store account.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Names_required'
@@ -8630,6 +8646,7 @@ paths:
       summary: DELETE object-store-accounts
       description: The deletion of an object store account.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Ids'
@@ -8693,6 +8710,7 @@ paths:
       summary: GET object-store-users
       description: List object store users and their attributes.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -8731,6 +8749,7 @@ paths:
       summary: POST object-store-users
       description: Create object store users to administer object storage for an object store account.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Names_required'
@@ -8752,6 +8771,7 @@ paths:
       summary: DELETE object-store-users
       description: Delete an object store user.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Ids'
@@ -8772,6 +8792,7 @@ paths:
       summary: GET object-store-users/policies/object-store-access
       description: List object store users and their access policies.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -8812,6 +8833,7 @@ paths:
       summary: POST object-store-users/policies/object-store-access
       description: Grant access policies to an object store user.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Member_ids'
@@ -8836,6 +8858,7 @@ paths:
       summary: DELETE object-store-users/policies/object-store-access
       description: Revoke an object store user’s access policy.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Member_ids'
@@ -8858,6 +8881,7 @@ paths:
       summary: GET object-store-virtual-hosts
       description: The list of object store virtual hosts.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -8896,6 +8920,7 @@ paths:
       description: |
         The creation of an object store virtual host. A maximum of `10` virtual hosts is supported.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Names_required'
@@ -8917,6 +8942,7 @@ paths:
       summary: DELETE object-store-virtual-hosts
       description: The deletion of an object store virtual host.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Ids'
@@ -11728,6 +11754,7 @@ paths:
       summary: GET policies/object-store-access
       description: The list of access policies and their associated attributes.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -11768,6 +11795,7 @@ paths:
       summary: GET policies/object-store-access/members
       description: List object store users and their access policies.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -11809,6 +11837,7 @@ paths:
       summary: POST policies/object-store-access/members
       description: Grant access policies to an object store user.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Member_ids'
@@ -11834,6 +11863,7 @@ paths:
       summary: DELETE policies/object-store-access/members
       description: Revokes an object store user's access policy.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Context_names'
       - $ref: '#/components/parameters/Member_ids'
@@ -11857,6 +11887,7 @@ paths:
       summary: GET policies/object-store-access/rules
       description: The list of access policy rules and their associated attributes.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Allow_errors'
       - $ref: '#/components/parameters/Context_names_get'
@@ -16902,6 +16933,7 @@ paths:
       description: |
         Displays a list of software bundles.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Filter'
       - $ref: '#/components/parameters/Ids'
@@ -16924,6 +16956,7 @@ paths:
       description: |
         Creates and initiates a software bundle download.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       requestBody:
         content:
@@ -17567,9 +17600,9 @@ paths:
       x-pure-block-remote-execution: true
       tags:
       - Support
-      summary: List connection paths
+      summary: List support settings
       description: |
-        Displays connection paths between the current array and each connected array.
+        Displays the array's phonehome and proxy settings and the status of remote assist.
       parameters:
       - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
@@ -17590,9 +17623,9 @@ paths:
       x-pure-block-remote-execution: true
       tags:
       - Support
-      summary: Create connection path
+      summary: Update support settings
       description: |
-        Creates a connection path from the array to another array.
+        Updates the array's phonehome or proxy settings, or starts or stops a remote assist session.
       parameters:
       - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'

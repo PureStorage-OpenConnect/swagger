@@ -29771,6 +29771,7 @@ components:
               The effective quota limit applied against the size of the bucket, displayed in bytes.
               If unset, the bucket is unlimited in size.
             type: integer
+            format: int64
           retention_lock:
             description: |
               If set to `ratcheted`, then `object_lock_config.default_retention_mode`
@@ -33061,6 +33062,7 @@ components:
               The effective quota limit applied against the size of the account, displayed in bytes.
               If unset, the account is unlimited in size.
             type: integer
+            format: int64
           realms:
             description: |
               The realms containing this account.
@@ -35691,6 +35693,7 @@ components:
             bucket creation does not specify its own value. If unset, the bucket
             default is unlimited in size.
           type: integer
+          format: int64
     TrustPolicyRule:
       allOf:
       - $ref: '#/components/schemas/_builtInNoId'
