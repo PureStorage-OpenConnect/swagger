@@ -3523,6 +3523,7 @@ paths:
       summary: List pods
       description: Displays a list of pods that are stretched to this array.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Continuation_token'
       - $ref: '#/components/parameters/Destroyed'
@@ -3552,6 +3553,7 @@ paths:
         After a pod has been created, add volumes and protection groups to the pod,
         and then stretch the pod to another (connected) array.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Names'
       requestBody:
@@ -3578,6 +3580,7 @@ paths:
         Eradicated pods cannot be recovered. Pods are destroyed using the PATCH method.
         The `ids` or `names` parameter is required, but cannot be set together.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Eradicate_contents'
       - $ref: '#/components/parameters/Ids'
@@ -3592,6 +3595,7 @@ paths:
       summary: Modify a pod
       description: Modifies pod details.
       parameters:
+      - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
       - $ref: '#/components/parameters/Abort_quiesce'
       - $ref: '#/components/parameters/Destroy_contents'
@@ -6360,8 +6364,9 @@ paths:
     get:
       tags:
       - Support
-      summary: List connection paths
-      description: Displays connection paths between the current array and each connected array.
+      summary: List support settings
+      description: |
+        Displays the array's phonehome and proxy settings and the status of remote assist.
       parameters:
       - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
@@ -6381,8 +6386,9 @@ paths:
     patch:
       tags:
       - Support
-      summary: Create connection path
-      description: Creates a connection path from the array to another array.
+      summary: Update support settings
+      description: |
+        Updates the array's phonehome or proxy settings, or starts or stops a remote assist session.
       parameters:
       - $ref: '#/components/parameters/Authorization'
       - $ref: '#/components/parameters/XRequestId'
