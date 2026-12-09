@@ -346,6 +346,12 @@
   url: specs/FA2.59.spec.yaml
   version: '2.59'
   version_sort: 260
+- filename: FA2.60.spec.yaml
+  model: FlashArray
+  name: FlashArray v2.60
+  url: specs/FA2.60.spec.yaml
+  version: '2.60'
+  version_sort: 261
 - filename: FB1.0.spec.yaml
   model: FlashBlade
   name: FlashBlade v1.0
